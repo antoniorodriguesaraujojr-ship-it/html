@@ -13,18 +13,16 @@
     <title>Ajr Soluções</title>
 </head>
 
-<body>
+<body class="home-page">
 
-</body>
 <header>
     <div class="logo">Ajr Soluções</div>
     <nav>
         <ul>
-            <li>Home</li>
-            <li>Serviços</li>
-            <li>Produtos</li>
-            <li>Contato</li>
-
+            <li><a href="index.html">Home</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
         </ul>
     </nav>
 </header>
@@ -47,7 +45,7 @@
                     sua residência ou empresa de qualquer lugar. Com tecnologia moderna e instalação profissional,
                     proporcionamos mais proteção, controle e confiança para o seu patrimônio.
                 </p>
-                <button class="btn">Saiba Mais</button>
+                <button class="btn" data-modal="modal-cftv">Saiba Mais</button>
 
             </div>
 
@@ -66,7 +64,7 @@
                     garantindo praticidade, organização e proteção. Tenha mais controle sobre quem entra e sai do seu
                     ambiente, com tecnologia confiável e instalação profissional.
                 </p>
-                <button class="btn">Saiba Mais</button>
+                <button class="btn" data-modal="modal-acesso">Saiba Mais</button>
 
             </div>
         </div>
@@ -85,7 +83,7 @@
                     comunicação imediata com aplicativos e centrais de monitoramento. Mais segurança, rapidez na
                     resposta e tranquilidade para você e sua família.
                 </p>
-                <button class="btn">Saiba Mais</button>
+                <button class="btn" data-modal="modal-alarme">Saiba Mais</button>
 
             </div>
         </div>
@@ -123,7 +121,109 @@
 
 </main>
 
-<body>
+    <!-- Modais "Saiba Mais" -->
+    <div id="modal-cftv" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <span class="modal-tag">Intelbras</span>
+                <h2 class="modal-title">Segurança Total: Monitoramento Inteligente 24/7</h2>
+                <p class="modal-intro">Tenha o controle total do seu patrimônio na palma da mão. Nossas soluções de <strong>CFTV Intelbras</strong> oferecem vigilância contínua com câmeras de altíssima definição, garantindo imagens nítidas tanto de dia quanto de noite.</p>
+                
+                <div class="modal-section">
+                    <h3>Recursos em Destaque</h3>
+                    <ul class="modal-list">
+                        <li>📹 <strong>Câmeras IP de Alta Resolução:</strong> Imagens Full HD ou 4K com riqueza de detalhes.</li>
+                        <li>🌙 <strong>Visão Noturna Avançada:</strong> Tecnologia infravermelha para escuro absoluto.</li>
+                        <li>☁️ <strong>Gravação Local e Nuvem:</strong> Segurança dupla para evitar perdas de gravações.</li>
+                        <li>🗣️ <strong>Áudio Bidirecional:</strong> Ouça e fale com o ambiente monitorado.</li>
+                        <li>🚨 <strong>Detecção de Movimento Inteligente:</strong> Alertas no celular em tempo real para atividades suspeitas.</li>
+                    </ul>
+                </div>
+                
+                <div class="modal-section">
+                    <h3>Onde Aplicamos</h3>
+                    <p>Condomínios, Empresas, Comércios e Residências.</p>
+                </div>
+                
+                <div class="modal-section">
+                    <h3>Diferencial Técnico Ajr Soluções</h3>
+                    <p>Projeto personalizado, infraestrutura limpa e organizada, suporte e configuração completa dos aplicativos.</p>
+                </div>
+                
+                <a href="https://wa.me/5511954873925" target="_blank" rel="noopener noreferrer" class="btn modal-cta-btn">SOLICITAR ORÇAMENTO DE CFTV NO WHATSAPP</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-acesso" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <span class="modal-tag">Control iD</span>
+                <h2 class="modal-title">Acesso Inteligente: Controle de Fluxo Rígido e Segurança Avançada</h2>
+                <p class="modal-intro">Gerencie e audite com precisão máxima quem entra e sai do seu espaço. Com a tecnologia da <strong>Control iD</strong>, você elimina a vulnerabilidade de chaves físicas e garante o controle de acesso de forma ágil, segura e totalmente integrada.</p>
+                
+                <div class="modal-section">
+                    <h3>Recursos em Destaque</h3>
+                    <ul class="modal-list">
+                        <li>👤 <strong>Reconhecimento Facial:</strong> Abertura por biometria facial rápida e sem toque.</li>
+                        <li>☝️ <strong>Leitores Biométricos:</strong> Identificação por impressão digital de alta precisão.</li>
+                        <li>💳 <strong>Cartões e Senhas:</strong> Tags RFID ou senhas numéricas para visitantes e funcionários.</li>
+                        <li>🚧 <strong>Catracas e Fechaduras Eletroímã:</strong> Bloqueio físico robusto integrado com sistema de emergência.</li>
+                        <li>💻 <strong>Software de Gestão Web:</strong> Relatórios de acessos e cadastro simplificado.</li>
+                    </ul>
+                </div>
+                
+                <div class="modal-section">
+                    <h3>Onde Aplicamos</h3>
+                    <p>Portarias de condomínios, empresas, academias e escritórios.</p>
+                </div>
+                
+                <div class="modal-section">
+                    <h3>Diferencial Técnico Ajr Soluções</h3>
+                    <p>Integração nativa com softwares de segurança e treinamento completo de uso para os operadores.</p>
+                </div>
+                
+                <a href="https://wa.me/5511954873925" target="_blank" rel="noopener noreferrer" class="btn modal-cta-btn">SOLICITAR PROJETO DE CONTROLE DE ACESSO</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-alarme" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <span class="modal-tag">Intelbras</span>
+                <h2 class="modal-title">Prevenção Ativa: Proteção Patrimonial de Alta Tecnologia e Resposta Rápida</h2>
+                <p class="modal-intro">Evite invasões antes mesmo que elas aconteçam. O sistema de <strong>Alarme Inteligente Intelbras (Linha AMT)</strong> une detecção ultra-precisa à praticidade de sensores sem fio, assegurando uma instalação sem intervenções estruturais.</p>
+                
+                <div class="modal-section">
+                    <h3>Recursos em Destaque</h3>
+                    <ul class="modal-list">
+                        <li>🧠 <strong>Central de Alarme Inteligente:</strong> Alta capacidade de zonas com detecção imediata.</li>
+                        <li>📡 <strong>Dispositivos Sem Fio:</strong> Instalação limpa e livre de cabeamento aparente pelas paredes.</li>
+                        <li>🛡️ <strong>Sensores de Presença e Barreira:</strong> Sensores perimetrais inteligentes com função Pet (ignoram animais de estimação).</li>
+                        <li>🔊 <strong>Sirenes de Alta Potência:</strong> Alerta sonoro imediato para dissuadir intrusos.</li>
+                        <li>📱 <strong>Comunicação GPRS/IP/App:</strong> Envio imediato de notificações de disparo para seu celular.</li>
+                    </ul>
+                </div>
+                
+                <div class="modal-section">
+                    <h3>Onde Aplicamos</h3>
+                    <p>Residências, Condomínios, Lojas e Galpões.</p>
+                </div>
+                
+                <div class="modal-section">
+                    <h3>Diferencial Técnico Ajr Soluções</h3>
+                    <p>Dimensionamento correto das zonas vulneráveis e instalação limpa, integrada com aplicativo móvel.</p>
+                </div>
+                
+                <a href="https://wa.me/5511954873925" target="_blank" rel="noopener noreferrer" class="btn modal-cta-btn">SOLICITAR PROPOSTA DE ALARME NO WHATSAPP</a>
+            </div>
+        </div>
+    </div>
+
     <script src="./scripts.js"></script>
 
 </body>
