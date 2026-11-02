@@ -4,230 +4,268 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ajr Soluções - Especialistas em Segurança Eletrônica, CFTV Inteligente, Controle de Acesso e Sistemas de Alarme em São Paulo.">
+    <meta name="theme-color" content="#050510">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <title>Ajr Soluções</title>
+
+    <title>Ajr Soluções | Segurança Eletrônica & Tecnologia</title>
 </head>
 
 <body class="home-page">
 
-<header>
-    <div class="logo">Ajr Soluções</div>
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="servicos.html">Serviços</a></li>
-            <li><a href="produtos.html">Produtos</a></li>
-            <li><a href="contato.html">Contato</a></li>
-        </ul>
-    </nav>
-</header>
+    <header>
+        <a href="index.html" class="logo">Ajr Soluções</a>
 
-<main class="container">
-
-    <div class="list">
-
-
-        <div class="item active">
-            <div class="product-img">
-                <img src="img/cftv.png" alt="CâMERAS">
-            </div>
-            <div class="content">
-                <p class="product-tag">INTELBRAS</p>
-                <p class="product-name">Sistema de CFTV</p>
-                <p class="description">
-                    Oferecemos soluções completas em CFTV para garantir segurança e tranquilidade. Trabalhamos com
-                    câmeras de alta resolução, monitoramento em tempo real e gravação inteligente, permitindo acompanhar
-                    sua residência ou empresa de qualquer lugar. Com tecnologia moderna e instalação profissional,
-                    proporcionamos mais proteção, controle e confiança para o seu patrimônio.
-                </p>
-                <button class="btn" data-modal="modal-cftv">Saiba Mais</button>
-
-            </div>
-
-        </div>
-
-        <div class="item">
-            <div class="product-img">
-                <img src="img/Controle de acesso.png" alt="CONTROLE DE ACESSO">
-            </div>
-            <div class="content">
-                <p class="product-tag">CONTROL ID</p>
-                <p class="product-name">Controle de acesso</p>
-                <p class="description">
-                    Soluções modernas para gestão e segurança de entradas e saídas em residências, empresas e
-                    condomínios. Trabalhamos com sistemas de cartões, biometria, senhas e reconhecimento facial,
-                    garantindo praticidade, organização e proteção. Tenha mais controle sobre quem entra e sai do seu
-                    ambiente, com tecnologia confiável e instalação profissional.
-                </p>
-                <button class="btn" data-modal="modal-acesso">Saiba Mais</button>
-
-            </div>
-        </div>
-
-        <div class="item">
-            <div class="product-img">
-                <img src="img/Post instagram para segurança eletrônica monitoramento inteligente (6).png"
-                    alt="SISTEMA DE ALARME">
-            </div>
-            <div class="content">
-                <p class="product-tag">INTELBRAS</p>
-                <p class="product-name">Sistema de alarme</p>
-                <p class="description">
-                    Proteja seu patrimônio com sistemas de alarme inteligentes, que detectam invasões e situações de
-                    risco em tempo real. Nossas soluções contam com sensores de presença, abertura e impacto, além de
-                    comunicação imediata com aplicativos e centrais de monitoramento. Mais segurança, rapidez na
-                    resposta e tranquilidade para você e sua família.
-                </p>
-                <button class="btn" data-modal="modal-alarme">Saiba Mais</button>
-
-            </div>
-        </div>
-
-
-    </div>
-
-    <div class="arrows">
-        <button class="arrow-btn" id="prev">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#ffff" class="bi bi-caret-left-fill"
-                viewBox="0 0 16 16">
-                <path
-                    d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
-            </svg>
+        <button class="mobile-toggle" aria-label="Alternar Menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
         </button>
 
-        <button class="arrow-btn" id="next">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#ffff" class="bi bi-caret-right-fill"
-                viewBox="0 0 16 16">
-                <path
-                    d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
-            </svg>
-        </button>
+        <nav>
+            <ul>
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    </div>
+    <main class="container">
 
-    <div class="indicators">
-        <div class="numbers">01</div>
-        <div class="dots">
-            <div class="dot active"></div>
-            <div class="dot"></div>
-            <div class="dot"></div>
+        <div class="list">
+
+            <!-- Item 1: CFTV -->
+            <div class="item active">
+                <div class="product-img">
+                    <img src="img/cftv...png" alt="Sistema de CFTV e Câmeras de Segurança">
+                </div>
+                <div class="content">
+                    <span class="product-tag">INTELBRAS </span>
+                    <h1 class="product-name">Sistema de CFTV</h1>
+                    <p class="description">
+                        Oferecemos soluções completas em CFTV para garantir segurança e tranquilidade. Trabalhamos com
+                        câmeras de alta resolução, monitoramento em tempo real e gravação inteligente, permitindo
+                        acompanhar sua residência ou empresa de qualquer lugar com total confiabilidade.
+                    </p>
+                    <button class="btn" data-modal="modal-cftv">Saiba Mais</button>
+                </div>
+            </div>
+
+            <!-- Item 2: Controle de Acesso -->
+            <div class="item">
+                <div class="product-img">
+                    <img src="img/Controle de acesso.png" alt="Sistemas Modernos de Controle de Acesso">
+                </div>
+                <div class="content">
+                    <span class="product-tag">CONTROL ID</span>
+                    <h2 class="product-name">Controle de Acesso</h2>
+                    <p class="description">
+                        Soluções modernas para gestão e segurança de entradas e saídas em condomínios e corporações.
+                        Trabalhamos com sistemas de reconhecimento facial, biometria digital, cartões RFID e senhas,
+                        garantindo praticidade, auditoria rígida e máxima proteção ao seu ambiente.
+                    </p>
+                    <button class="btn" data-modal="modal-acesso">Saiba Mais</button>
+                </div>
+            </div>
+
+            <!-- Item 3: Alarmes -->
+            <div class="item">
+                <div class="product-img">
+                    <img src="img/Post instagram para segurança eletrônica monitoramento inteligente (6).png"
+                        alt="Sistemas Inteligentes de Alarme">
+                </div>
+                <div class="content">
+                    <span class="product-tag">INTELBRAS</span>
+                    <h2 class="product-name">Sistema de Alarme</h2>
+                    <p class="description">
+                        Proteja seu patrimônio com alarmes inteligentes que detectam invasões em tempo real. Soluções
+                        com sensores perimetrais, tecnologia sem fio, barreiras ativas e notificação instantânea no seu
+                        celular para uma resposta ágil e eficaz.
+                    </p>
+                    <button class="btn" data-modal="modal-alarme">Saiba Mais</button>
+                </div>
+            </div>
+
         </div>
-    </div>
 
-</main>
+        <!-- Controles de Navegação (Setas) -->
+        <div class="arrows">
+            <button class="arrow-btn" id="prev" aria-label="Slide anterior">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+                </svg>
+            </button>
 
-    <!-- Modais "Saiba Mais" -->
-    <div id="modal-cftv" class="modal-overlay">
+            <button class="arrow-btn" id="next" aria-label="Próximo slide">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Indicadores Numéricos e Barras -->
+        <div class="indicators">
+            <div class="numbers">01</div>
+            <div class="dots">
+                <div class="dot active" title="Ir para slide 1"></div>
+                <div class="dot" title="Ir para slide 2"></div>
+                <div class="dot" title="Ir para slide 3"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Modais Informativos "Saiba Mais" -->
+    <div id="modal-cftv" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-cftv">
         <div class="modal-card">
-            <button class="modal-close">&times;</button>
+            <button class="modal-close" aria-label="Fechar janela">&times;</button>
             <div class="modal-body">
-                <span class="modal-tag">Intelbras</span>
-                <h2 class="modal-title">Segurança Total: Monitoramento Inteligente 24/7</h2>
-                <p class="modal-intro">Tenha o controle total do seu patrimônio na palma da mão. Nossas soluções de <strong>CFTV Intelbras</strong> oferecem vigilância contínua com câmeras de altíssima definição, garantindo imagens nítidas tanto de dia quanto de noite.</p>
-                
+                <span class="modal-tag">Intelbras & Hikvision</span>
+                <h2 id="title-cftv" class="modal-title">Segurança Total: Monitoramento Inteligente 24/7</h2>
+                <p class="modal-intro">
+                    Tenha o controle total do seu patrimônio na palma da mão. Nossas soluções de <strong>CFTV</strong>
+                    oferecem vigilância contínua com câmeras de altíssima definição, garantindo nitidez cristalina de
+                    dia e à noite.
+                </p>
+
                 <div class="modal-section">
                     <h3>Recursos em Destaque</h3>
                     <ul class="modal-list">
-                        <li>📹 <strong>Câmeras IP de Alta Resolução:</strong> Imagens Full HD ou 4K com riqueza de detalhes.</li>
-                        <li>🌙 <strong>Visão Noturna Avançada:</strong> Tecnologia infravermelha para escuro absoluto.</li>
-                        <li>☁️ <strong>Gravação Local e Nuvem:</strong> Segurança dupla para evitar perdas de gravações.</li>
-                        <li>🗣️ <strong>Áudio Bidirecional:</strong> Ouça e fale com o ambiente monitorado.</li>
-                        <li>🚨 <strong>Detecção de Movimento Inteligente:</strong> Alertas no celular em tempo real para atividades suspeitas.</li>
+                        <li>📹 <strong>Câmeras IP de Alta Resolução:</strong> Imagens Full HD ou 4K com riqueza de
+                            detalhes.</li>
+                        <li>🌙 <strong>Visão Noturna Avançada:</strong> Infravermelho inteligente para escuridão total.
+                        </li>
+                        <li>☁️ <strong>Gravação em Nuvem e Local:</strong> Segurança redundante para evitar perdas de
+                            dados.</li>
+                        <li>🗣️ <strong>Áudio Bidirecional:</strong> Permite escutar e falar no ambiente monitorado.
+                        </li>
+                        <li>🚨 <strong>Inteligência Artificial:</strong> Detecção precisa de pessoas e veículos sem
+                            falsos alarmes.</li>
                     </ul>
                 </div>
-                
+
                 <div class="modal-section">
                     <h3>Onde Aplicamos</h3>
-                    <p>Condomínios, Empresas, Comércios e Residências.</p>
+                    <p>Condomínios residenciais, centros empresariais, galpões, comércios e residências.</p>
                 </div>
-                
+
                 <div class="modal-section">
                     <h3>Diferencial Técnico Ajr Soluções</h3>
-                    <p>Projeto personalizado, infraestrutura limpa e organizada, suporte e configuração completa dos aplicativos.</p>
+                    <p>Projetos técnicos sob medida, cabeamento estruturado organizado e suporte completo para
+                        aplicativos móveis.</p>
                 </div>
-                
-                <a href="https://wa.me/5511954873925" target="_blank" rel="noopener noreferrer" class="btn modal-cta-btn">SOLICITAR ORÇAMENTO DE CFTV NO WHATSAPP</a>
+
+                <a href="https://wa.me/5511954873925?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20CFTV."
+                    target="_blank" rel="noopener noreferrer" class="modal-cta-btn">
+                    SOLICITAR ORÇAMENTO NO WHATSAPP
+                </a>
             </div>
         </div>
     </div>
 
-    <div id="modal-acesso" class="modal-overlay">
+    <div id="modal-acesso" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-acesso">
         <div class="modal-card">
-            <button class="modal-close">&times;</button>
+            <button class="modal-close" aria-label="Fechar janela">&times;</button>
             <div class="modal-body">
-                <span class="modal-tag">Control iD</span>
-                <h2 class="modal-title">Acesso Inteligente: Controle de Fluxo Rígido e Segurança Avançada</h2>
-                <p class="modal-intro">Gerencie e audite com precisão máxima quem entra e sai do seu espaço. Com a tecnologia da <strong>Control iD</strong>, você elimina a vulnerabilidade de chaves físicas e garante o controle de acesso de forma ágil, segura e totalmente integrada.</p>
-                
+                <span class="modal-tag">Control iD & Hikvision</span>
+                <h2 id="title-acesso" class="modal-title">Acesso Inteligente: Controle Rígido e Eficiência</h2>
+                <p class="modal-intro">
+                    Elimine as vulnerabilidades de chaves físicas e cadernos manuais. Com a tecnologia líder da
+                    <strong>Control iD</strong>, seu fluxo de visitantes e funcionários se torna muito mais seguro e
+                    auditável.
+                </p>
+
                 <div class="modal-section">
                     <h3>Recursos em Destaque</h3>
                     <ul class="modal-list">
-                        <li>👤 <strong>Reconhecimento Facial:</strong> Abertura por biometria facial rápida e sem toque.</li>
-                        <li>☝️ <strong>Leitores Biométricos:</strong> Identificação por impressão digital de alta precisão.</li>
-                        <li>💳 <strong>Cartões e Senhas:</strong> Tags RFID ou senhas numéricas para visitantes e funcionários.</li>
-                        <li>🚧 <strong>Catracas e Fechaduras Eletroímã:</strong> Bloqueio físico robusto integrado com sistema de emergência.</li>
-                        <li>💻 <strong>Software de Gestão Web:</strong> Relatórios de acessos e cadastro simplificado.</li>
+                        <li>👤 <strong>Reconhecimento Facial:</strong> Validação instantânea e sem contato físico.</li>
+                        <li>☝️ <strong>Leitores Biométricos:</strong> Precisão de identificação por digital.</li>
+                        <li>💳 <strong>Tags RFID e Senhas:</strong> Agilidade para moradores e controle de visitantes.
+                        </li>
+                        <li>🚧 <strong>Eletroímãs e Catracas:</strong> Bloqueio físico de alta durabilidade e segurança.
+                        </li>
+                        <li>💻 <strong>Software de Gestão Web:</strong> Emissão de relatórios em tempo real.</li>
                     </ul>
                 </div>
-                
+
                 <div class="modal-section">
                     <h3>Onde Aplicamos</h3>
-                    <p>Portarias de condomínios, empresas, academias e escritórios.</p>
+                    <p>Portarias condominiais, empresas, data centers, academias e clínicas.</p>
                 </div>
-                
+
                 <div class="modal-section">
                     <h3>Diferencial Técnico Ajr Soluções</h3>
-                    <p>Integração nativa com softwares de segurança e treinamento completo de uso para os operadores.</p>
+                    <p>Instalação de nobreaks dedicados, parametrização segura e treinamento para a equipe de
+                        operadores.</p>
                 </div>
-                
-                <a href="https://wa.me/5511954873925" target="_blank" rel="noopener noreferrer" class="btn modal-cta-btn">SOLICITAR PROJETO DE CONTROLE DE ACESSO</a>
+
+                <a href="https://wa.me/5511954873925?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20Controle%20de%20Acesso."
+                    target="_blank" rel="noopener noreferrer" class="modal-cta-btn">
+                    SOLICITAR PROJETO NO WHATSAPP
+                </a>
             </div>
         </div>
     </div>
 
-    <div id="modal-alarme" class="modal-overlay">
+    <div id="modal-alarme" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-alarme">
         <div class="modal-card">
-            <button class="modal-close">&times;</button>
+            <button class="modal-close" aria-label="Fechar janela">&times;</button>
             <div class="modal-body">
-                <span class="modal-tag">Intelbras</span>
-                <h2 class="modal-title">Prevenção Ativa: Proteção Patrimonial de Alta Tecnologia e Resposta Rápida</h2>
-                <p class="modal-intro">Evite invasões antes mesmo que elas aconteçam. O sistema de <strong>Alarme Inteligente Intelbras (Linha AMT)</strong> une detecção ultra-precisa à praticidade de sensores sem fio, assegurando uma instalação sem intervenções estruturais.</p>
-                
+                <span class="modal-tag">Intelbras Linha AMT</span>
+                <h2 id="title-alarme" class="modal-title">Prevenção Ativa: Proteção de Alta Tecnologia</h2>
+                <p class="modal-intro">
+                    Evite incidentes antes que ocorram. Os sistemas de <strong>Alarme Inteligente Intelbras</strong>
+                    combinam detecção perimétrica sensível com tecnologia sem fio, proporcionando uma instalação rápida
+                    e sem reformas estruturais.
+                </p>
+
                 <div class="modal-section">
                     <h3>Recursos em Destaque</h3>
                     <ul class="modal-list">
-                        <li>🧠 <strong>Central de Alarme Inteligente:</strong> Alta capacidade de zonas com detecção imediata.</li>
-                        <li>📡 <strong>Dispositivos Sem Fio:</strong> Instalação limpa e livre de cabeamento aparente pelas paredes.</li>
-                        <li>🛡️ <strong>Sensores de Presença e Barreira:</strong> Sensores perimetrais inteligentes com função Pet (ignoram animais de estimação).</li>
-                        <li>🔊 <strong>Sirenes de Alta Potência:</strong> Alerta sonoro imediato para dissuadir intrusos.</li>
-                        <li>📱 <strong>Comunicação GPRS/IP/App:</strong> Envio imediato de notificações de disparo para seu celular.</li>
+                        <li>🧠 <strong>Centrais Monitoradas:</strong> Alta capacidade de zonas com disparo instantâneo.
+                        </li>
+                        <li>📡 <strong>Sensores Sem Fio:</strong> Sem fios aparentes, mantendo a estética do ambiente.
+                        </li>
+                        <li>🛡️ <strong>Função Pet Immunity:</strong> Sensores perimetrais que ignoram animais
+                            domésticos.</li>
+                        <li>🔊 <strong>Sirenes de Alta Potência:</strong> Dissuasão sonora imediata de invasores.</li>
+                        <li>📱 <strong>Comunicação Via App / IP:</strong> Alertas imediatos enviados para seu
+                            smartphone.</li>
                     </ul>
                 </div>
-                
+
                 <div class="modal-section">
                     <h3>Onde Aplicamos</h3>
-                    <p>Residências, Condomínios, Lojas e Galpões.</p>
+                    <p>Residências, indústrias, comércios, condomínios e depósitos logísticos.</p>
                 </div>
-                
+
                 <div class="modal-section">
                     <h3>Diferencial Técnico Ajr Soluções</h3>
-                    <p>Dimensionamento correto das zonas vulneráveis e instalação limpa, integrada com aplicativo móvel.</p>
+                    <p>Dimensionamento criterioso das zonas vulneráveis e integração total com os demais sistemas de
+                        segurança.</p>
                 </div>
-                
-                <a href="https://wa.me/5511954873925" target="_blank" rel="noopener noreferrer" class="btn modal-cta-btn">SOLICITAR PROPOSTA DE ALARME NO WHATSAPP</a>
+
+                <a href="https://wa.me/5511954873925?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20Sistema%20de%20Alarme."
+                    target="_blank" rel="noopener noreferrer" class="modal-cta-btn">
+                    SOLICITAR PROPOSTA NO WHATSAPP
+                </a>
             </div>
         </div>
     </div>
 
-    <script src="./scripts.js"></script>
+    <script src="scripts.js"></script>
 
 </body>
-
-
 
 </html>
